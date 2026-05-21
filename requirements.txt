@@ -1,0 +1,11 @@
+ultralytics
+roboflow
+opencv-python
+numpy
+matplotlib
+pandas
+pyyaml
+tqdm
+Pillow
+scikit-learn
+supervision
