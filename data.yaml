@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 2
+names: ['ball', 'player']
+
+roboflow:
+  workspace: cesar-del-rio-de-la-rosa
+  project: cesar-del-rio-de-la-rosa
+  version: dataset
+  license: Private
+  url: https://app.roboflow.com/cesar-del-rio-de-la-rosa/cesar-del-rio-de-la-rosa/dataset
